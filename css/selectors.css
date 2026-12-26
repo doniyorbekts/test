@@ -1,0 +1,11 @@
+/* Css  syntax */
+/* selector {
+    property: value;
+} */
+h1 {
+  color: red;
+}
+p {
+  background-color: aqua;
+  color: brown;
+}

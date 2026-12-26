@@ -1,0 +1,11 @@
+/* CSS sspecificity qoi0dasi */
+/* !Important > Inline styles > ID selector >Class va Attribute selector>Tag selector */
+#heading1 {
+  color: brown;
+}
+.heading {
+  font-size: 48px;
+}
+h1 {
+  font-size: 12px;
+}
